@@ -1,0 +1,10 @@
+{
+  "rows": 44,
+  "images": 82,
+  "model_calls": 0,
+  "cache_hits": 0,
+  "retries": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "runtime_seconds": 0.044
+}
